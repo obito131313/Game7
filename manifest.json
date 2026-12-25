@@ -1,0 +1,33 @@
+{
+ "name": "قرية الغروب",
+ "short_name": "قرية الغروب",
+ "description": "لعبة ثلاثية الأبعاد بستايل الأنمي تتحكم بمهاراتها بإيماءات يدك",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#2b1d4e",
+ "theme_color": "#2b1d4e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
